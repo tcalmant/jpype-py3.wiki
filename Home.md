@@ -1,2 +1,2 @@
 Welcome to the jpype wiki!
-[[Whitepaper userfriendly API|UserfriendlyApi]]
+[[Whitepaper for a userfriendly JPype API|UserfriendlyApiWhitepaper]]
